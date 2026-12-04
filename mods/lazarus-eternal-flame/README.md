@@ -1,6 +1,7 @@
 # Lazarus Eternal Flame
 
 ![image](image.jpg)
+![image2](image2.jpg)
 
 ## Download
 - [LazarusEternalFlame_1.0_build27089355.zip](https://github.com/Grimish-ng/cronos-mods/releases/download/lazarus-eternal-flame-v1.0/LazarusEternalFlame_1.0_build27089355.zip)

@@ -1,6 +1,7 @@
 # Lazarus Overcharge
 
 ![image](image.jpg)
+![image2](image2.jpg)
 
 ## Download
 - [LazarusOvercharge_1.0_build27089355.zip](https://github.com/Grimish-ng/cronos-mods/releases/download/lazarus-overcharge-v1.0/LazarusOvercharge_1.0_build27089355.zip)

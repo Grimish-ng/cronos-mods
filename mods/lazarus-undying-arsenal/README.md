@@ -1,6 +1,7 @@
 # Lazarus Undying Arsenal
 
 ![image](image.jpg)
+![image2](image2.jpg)
 
 ## Download
 - [LazarusUndyingArsenal_1.0_build27089355.zip](https://github.com/Grimish-ng/cronos-mods/releases/download/lazarus-undying-arsenal-v1.0/LazarusUndyingArsenal_1.0_build27089355.zip)
