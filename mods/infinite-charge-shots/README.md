@@ -3,7 +3,9 @@
 ![image](image.jpg)
 
 ## Download
-- [InfiniteChargeShots_Rebuilt_1.0-rebuild2_build27089355.zip](https://github.com/Grimish-ng/cronos-mods/releases/download/build-27089355/InfiniteChargeShots_Rebuilt_1.0-rebuild2_build27089355.zip)
+- [InfiniteChargeShots_Rebuilt_1.0-rebuild2_build27089355.zip](https://github.com/Grimish-ng/./releases/download/infinite-charge-shots-v1.0-rebuild2/InfiniteChargeShots_Rebuilt_1.0-rebuild2_build27089355.zip)
+
+Release page: [infinite-charge-shots-v1.0-rebuild2](https://github.com/Grimish-ng/./releases/tag/infinite-charge-shots-v1.0-rebuild2)
 
 
 **Compatibility rebuild** of [Infinite Charge Shots - No Ammo Loss](https://www.nexusmods.com/cronosthenewdawn/mods/68) by **argisht** for the **Dec 3, 2026 game update** (Steam build 27089355).

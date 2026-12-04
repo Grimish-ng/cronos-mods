@@ -4,7 +4,9 @@
 ![image2](image2.jpg)
 
 ## Download
-- [RebalanceYourAmmoAndEnergy_1.1_build27089355.zip](https://github.com/Grimish-ng/cronos-mods/releases/download/build-27089355/RebalanceYourAmmoAndEnergy_1.1_build27089355.zip)
+- [RebalanceYourAmmoAndEnergy_1.1_build27089355.zip](https://github.com/Grimish-ng/./releases/download/rebalance-ammo-energy-v1.1/RebalanceYourAmmoAndEnergy_1.1_build27089355.zip)
+
+Release page: [rebalance-ammo-energy-v1.1](https://github.com/Grimish-ng/./releases/tag/rebalance-ammo-energy-v1.1)
 
 
 A Story Mode rebalance for the **Dec 3, 2026 game update** (Steam build 27089355). Crafting gives more useful ammo, **Energy drops are doubled**, and upgrades are cheaper.

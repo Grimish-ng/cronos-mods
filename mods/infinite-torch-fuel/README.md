@@ -3,7 +3,9 @@
 ![image](image.jpg)
 
 ## Download
-- [InfiniteTorchFuel_Rebuilt_1.0-rebuild2_build27089355.zip](https://github.com/Grimish-ng/cronos-mods/releases/download/build-27089355/InfiniteTorchFuel_Rebuilt_1.0-rebuild2_build27089355.zip)
+- [InfiniteTorchFuel_Rebuilt_1.0-rebuild2_build27089355.zip](https://github.com/Grimish-ng/./releases/download/infinite-torch-fuel-v1.0-rebuild2/InfiniteTorchFuel_Rebuilt_1.0-rebuild2_build27089355.zip)
+
+Release page: [infinite-torch-fuel-v1.0-rebuild2](https://github.com/Grimish-ng/./releases/tag/infinite-torch-fuel-v1.0-rebuild2)
 
 
 **Compatibility rebuild** of [Infinite Torch Fuel](https://www.nexusmods.com/cronosthenewdawn/mods/71) by **MaVeRicK (IMaVeRicK)** for the **Dec 3, 2026 game update** (Steam build 27089355).

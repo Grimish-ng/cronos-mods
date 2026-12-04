@@ -6,12 +6,14 @@
 ![image4 - version chart](image4---version-chart.png)
 
 ## Download
-- [BurningStarterPistol_101QC_Fire_QuickCharge_1.2_build27089355.zip](https://github.com/Grimish-ng/cronos-mods/releases/download/build-27089355/BurningStarterPistol_101QC_Fire_QuickCharge_1.2_build27089355.zip)
-- [BurningStarterPistol_101_Fire_1.2_build27089355.zip](https://github.com/Grimish-ng/cronos-mods/releases/download/build-27089355/BurningStarterPistol_101_Fire_1.2_build27089355.zip)
-- [BurningStarterPistol_102_Fire_FreeChargedShot_1.2_build27089355.zip](https://github.com/Grimish-ng/cronos-mods/releases/download/build-27089355/BurningStarterPistol_102_Fire_FreeChargedShot_1.2_build27089355.zip)
-- [BurningStarterPistol_103_Fire_FreeChargedShot_QuickCharge_1.2_build27089355.zip](https://github.com/Grimish-ng/cronos-mods/releases/download/build-27089355/BurningStarterPistol_103_Fire_FreeChargedShot_QuickCharge_1.2_build27089355.zip)
-- [BurningStarterPistol_104_Fire_FreeChargedShot_QuickCharge_3xRadius_99Pierce_1.2_build27089355.zip](https://github.com/Grimish-ng/cronos-mods/releases/download/build-27089355/BurningStarterPistol_104_Fire_FreeChargedShot_QuickCharge_3xRadius_99Pierce_1.2_build27089355.zip)
-- [BurningStarterPistol_105_Fire_FreeChargedShot_QuickCharge_3xRadius_99Pierce_x100Damage_1.2_build27089355.zip](https://github.com/Grimish-ng/cronos-mods/releases/download/build-27089355/BurningStarterPistol_105_Fire_FreeChargedShot_QuickCharge_3xRadius_99Pierce_x100Damage_1.2_build27089355.zip)
+- [BurningStarterPistol_101QC_Fire_QuickCharge_1.2_build27089355.zip](https://github.com/Grimish-ng/./releases/download/burning-starter-pistol-v1.2/BurningStarterPistol_101QC_Fire_QuickCharge_1.2_build27089355.zip)
+- [BurningStarterPistol_101_Fire_1.2_build27089355.zip](https://github.com/Grimish-ng/./releases/download/burning-starter-pistol-v1.2/BurningStarterPistol_101_Fire_1.2_build27089355.zip)
+- [BurningStarterPistol_102_Fire_FreeChargedShot_1.2_build27089355.zip](https://github.com/Grimish-ng/./releases/download/burning-starter-pistol-v1.2/BurningStarterPistol_102_Fire_FreeChargedShot_1.2_build27089355.zip)
+- [BurningStarterPistol_103_Fire_FreeChargedShot_QuickCharge_1.2_build27089355.zip](https://github.com/Grimish-ng/./releases/download/burning-starter-pistol-v1.2/BurningStarterPistol_103_Fire_FreeChargedShot_QuickCharge_1.2_build27089355.zip)
+- [BurningStarterPistol_104_Fire_FreeChargedShot_QuickCharge_3xRadius_99Pierce_1.2_build27089355.zip](https://github.com/Grimish-ng/./releases/download/burning-starter-pistol-v1.2/BurningStarterPistol_104_Fire_FreeChargedShot_QuickCharge_3xRadius_99Pierce_1.2_build27089355.zip)
+- [BurningStarterPistol_105_Fire_FreeChargedShot_QuickCharge_3xRadius_99Pierce_x100Damage_1.2_build27089355.zip](https://github.com/Grimish-ng/./releases/download/burning-starter-pistol-v1.2/BurningStarterPistol_105_Fire_FreeChargedShot_QuickCharge_3xRadius_99Pierce_x100Damage_1.2_build27089355.zip)
+
+Release page: [burning-starter-pistol-v1.2](https://github.com/Grimish-ng/./releases/tag/burning-starter-pistol-v1.2)
 
 
 **Compatibility rebuild** of [Burning Starter Pistol with versions](https://www.nexusmods.com/cronosthenewdawn/mods/54) by **MMCtoyo** for the **Dec 3, 2026 game update** (Steam build 27089355). **All credit for the mod goes to MMCtoyo.**

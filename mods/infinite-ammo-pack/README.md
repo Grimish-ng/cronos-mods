@@ -3,7 +3,9 @@
 ![image](image.jpg)
 
 ## Download
-- [Cronos_InfiniteAmmoPack_1.0-rebuild2_build27089355.zip](https://github.com/Grimish-ng/cronos-mods/releases/download/build-27089355/Cronos_InfiniteAmmoPack_1.0-rebuild2_build27089355.zip)
+- [Cronos_InfiniteAmmoPack_1.0-rebuild2_build27089355.zip](https://github.com/Grimish-ng/./releases/download/infinite-ammo-pack-v1.0-rebuild2/Cronos_InfiniteAmmoPack_1.0-rebuild2_build27089355.zip)
+
+Release page: [infinite-ammo-pack-v1.0-rebuild2](https://github.com/Grimish-ng/./releases/tag/infinite-ammo-pack-v1.0-rebuild2)
 
 
 **Compatibility rebuild** of [Infinite Charge Shots](https://www.nexusmods.com/cronosthenewdawn/mods/68) by **argisht**, plus [Infinite Pyre Ammo](https://www.nexusmods.com/cronosthenewdawn/mods/72) and [Infinite Torch Fuel](https://www.nexusmods.com/cronosthenewdawn/mods/71) by **MaVeRicK** for the **Dec 3, 2026 game update** (Steam build 27089355).

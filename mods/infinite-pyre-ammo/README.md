@@ -3,7 +3,9 @@
 ![image](image.jpg)
 
 ## Download
-- [InfinitePyreAmmo_Rebuilt_1.0-rebuild2_build27089355.zip](https://github.com/Grimish-ng/cronos-mods/releases/download/build-27089355/InfinitePyreAmmo_Rebuilt_1.0-rebuild2_build27089355.zip)
+- [InfinitePyreAmmo_Rebuilt_1.0-rebuild2_build27089355.zip](https://github.com/Grimish-ng/./releases/download/infinite-pyre-ammo-v1.0-rebuild2/InfinitePyreAmmo_Rebuilt_1.0-rebuild2_build27089355.zip)
+
+Release page: [infinite-pyre-ammo-v1.0-rebuild2](https://github.com/Grimish-ng/./releases/tag/infinite-pyre-ammo-v1.0-rebuild2)
 
 
 **Compatibility rebuild** of [Infinite Pyre Ammo](https://www.nexusmods.com/cronosthenewdawn/mods/72) by **MaVeRicK (IMaVeRicK)** for the **Dec 3, 2026 game update** (Steam build 27089355).
