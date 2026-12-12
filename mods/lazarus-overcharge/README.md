@@ -4,17 +4,17 @@
 ![image2](image2.jpg)
 
 ## Download
-- [LazarusOvercharge_1.0_build27089355.zip](https://github.com/Grimish-ng/cronos-mods/releases/download/lazarus-overcharge-v1.0/LazarusOvercharge_1.0_build27089355.zip)
+- [LazarusOvercharge_1.1_build27089355.zip](https://github.com/Grimish-ng/cronos-mods/releases/download/lazarus-overcharge-v1.1/LazarusOvercharge_1.1_build27089355.zip)
 
-Release page: [lazarus-overcharge-v1.0](https://github.com/Grimish-ng/cronos-mods/releases/tag/lazarus-overcharge-v1.0)
+Release page: [lazarus-overcharge-v1.1](https://github.com/Grimish-ng/cronos-mods/releases/tag/lazarus-overcharge-v1.1)
 
 
 ## Infinite Charge Shots - no ammo loss on charged shots
-**Version 1.0**: a new mod for the Lazarus Update.
+**Version 1.1**: now covers the Cronos: Lazarus DLC too (one package for both campaigns).
 
 Inspired by [Infinite Charge Shots - No Ammo Loss](https://www.nexusmods.com/cronosthenewdawn/mods/68) by **argisht**. Uses the same one-value change on each of the four weapons, built from scratch on the Lazarus game files.
 
-**Built for the Lazarus Update**: Steam build 27089355, the Dec 3, 2026 patch that launched the **Cronos: Lazarus** DLC. Tested in the base game on that build. It doesn't change the DLC's new weapons and hasn't been tested inside the Lazarus campaign yet. You don't need the DLC to use it.
+**Built for Steam build 27089355** (Dec 3, 2026). **Version 1.1 covers the base game AND the Cronos: Lazarus DLC in one package.** Without the DLC it works exactly like 1.0. Tested in game in both campaigns.
 
 ## What it does
 Charge and fire freely: **charged shots don't use up extra ammo** on:
@@ -25,17 +25,20 @@ Charge and fire freely: **charged shots don't use up extra ammo** on:
 - **Spread Gun**
 
 The Starter Pistol, torch and mine trap are not touched.
+**Cronos: Lazarus DLC (new in 1.1):** the **Anvil**'s charged shot doesn't use up extra ammo either.
 
 ## Clean build
-The pak contains only the Annihilator, Heavy Rifle, Smart Gun and Spread Gun containers. No bundled copies of other game files, so it can't undo another mod's changes.
+The pak contains only the Annihilator, Heavy Rifle, Smart Gun and Spread Gun containers, plus the Lazarus Anvil (GenesisAnvilContainer_BP). No bundled copies of other game files, so it can't undo another mod's changes.
 
 ## Compatibility
 
-- Lazarus Hellfire Pistol, Lazarus Overcharge, Lazarus Bottomless Pyres, Lazarus Eternal Flame (or Lazarus Undying Arsenal) and Lazarus Scavenger's Fortune all work together: no two change the same game file.
+- Lazarus Hellfire Pistol, Lazarus Overcharge, Lazarus Bottomless Pyres, Lazarus Eternal Flame (or Lazarus Undying Arsenal), Lazarus Scavenger's Fortune, Lazarus Pyroclasm Gladius and the Lazarus Quickening mods (Phantom Step, Riftwalker, Hunter's Sigil) all work together: no two change the same game file.
 - **Tested on:** Steam, Linux (Proton). Windows uses the same files.
 - **GOG:** should work on the same game update (not tested).
 
 ## Installation
+**Updating from 1.0:** replace the old LazarusOvercharge folder in Paks\~mods with the new one (same folder and pak name). Nothing else to do.
+
 **Step 0 - Remove old versions.** Delete argisht's original Infinite Charge Shots (folders or files named i-ammo / i_ammo_P) from Paks and Paks\~mods. Older versions of these mods were named BurningStarterPistol_*, InfiniteChargeShots_Rebuilt, InfinitePyreAmmo_Rebuilt, InfiniteTorchFuel_Rebuilt and RebalanceYourAmmoAndEnergy. Delete those folders from Paks\~mods before installing: they change the same files.
 
 **Step 1 - Open the game's Paks folder.**

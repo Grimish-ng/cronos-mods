@@ -24,7 +24,7 @@ The pak contains only the mine trap container (TrapMineContainer_BP). No bundled
 
 ## Compatibility
 
-- Lazarus Hellfire Pistol, Lazarus Overcharge, Lazarus Bottomless Pyres, Lazarus Eternal Flame (or Lazarus Undying Arsenal) and Lazarus Scavenger's Fortune all work together: no two change the same game file.
+- Lazarus Hellfire Pistol, Lazarus Overcharge, Lazarus Bottomless Pyres, Lazarus Eternal Flame (or Lazarus Undying Arsenal), Lazarus Scavenger's Fortune, Lazarus Pyroclasm Gladius and the Lazarus Quickening mods (Phantom Step, Riftwalker, Hunter's Sigil) all work together: no two change the same game file.
 - **Tested on:** Steam, Linux (Proton). Windows uses the same files.
 - **GOG:** should work on the same game update (not tested).
 

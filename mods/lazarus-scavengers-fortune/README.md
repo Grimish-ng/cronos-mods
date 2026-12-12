@@ -4,17 +4,17 @@
 ![image2](image2.jpg)
 
 ## Download
-- [LazarusScavengersFortune_1.0_build27089355.zip](https://github.com/Grimish-ng/cronos-mods/releases/download/lazarus-scavengers-fortune-v1.0/LazarusScavengersFortune_1.0_build27089355.zip)
+- [LazarusScavengersFortune_1.1_build27089355.zip](https://github.com/Grimish-ng/cronos-mods/releases/download/lazarus-scavengers-fortune-v1.1/LazarusScavengersFortune_1.1_build27089355.zip)
 
-Release page: [lazarus-scavengers-fortune-v1.0](https://github.com/Grimish-ng/cronos-mods/releases/tag/lazarus-scavengers-fortune-v1.0)
+Release page: [lazarus-scavengers-fortune-v1.1](https://github.com/Grimish-ng/cronos-mods/releases/tag/lazarus-scavengers-fortune-v1.1)
 
 
 ## Rebalance Your Ammo and Energy - more ammo, 2x Energy, cheaper upgrades
-**Version 1.0**: a new mod for the Lazarus Update.
+**Version 1.1**: now covers the Cronos: Lazarus DLC too (one package for both campaigns).
 
 Inspired by [Azoriya's rebalance](https://www.nexusmods.com/cronosthenewdawn/mods/31). Uses **Azoriya**'s upgrade, item, heal and fabrication tables, **with permission**, plus new changes: handgun and shotgun crafting outputs (requested by greyderHan) and doubled Story Mode Energy.
 
-**Built for the Lazarus Update**: Steam build 27089355, the Dec 3, 2026 patch that launched the **Cronos: Lazarus** DLC. Tested in the base game on that build. It doesn't change the DLC's new weapons and hasn't been tested inside the Lazarus campaign yet. You don't need the DLC to use it.
+**Built for Steam build 27089355** (Dec 3, 2026). **Version 1.1 covers the base game AND the Cronos: Lazarus DLC in one package.** Without the DLC it works exactly like 1.0. Tested in game in the base campaign; the Lazarus part was checked against the game files.
 
 A Story Mode rebalance: crafting gives more useful ammo, **Energy drops are doubled**, and upgrades are cheaper.
 
@@ -35,6 +35,12 @@ A Story Mode rebalance: crafting gives more useful ammo, **Energy drops are doub
 - Example: supply box 240-400 -> 480-800, Terror 2000-6500 -> 4000-13000.
 - Energy placed directly in levels is not part of the loot tables and is unchanged.
 
+**Energy (Cronos: Lazarus Loot Tables, new in 1.1)**
+
+- Every Energy drop doubled in the DLC's loot tables (crates and enemies).
+- Example: Jaw 100 -> 200, crates 100-300 -> 200-600.
+- Lazarus has one set of loot tables, so there Energy is doubled on every difficulty.
+
 **Upgrades (Weapon And Suit Upgrade Tables)**
 
 - Handgun, second handgun, machine gun x2, shotgun x2: upgrade cost halved.
@@ -51,7 +57,7 @@ A Story Mode rebalance: crafting gives more useful ammo, **Energy drops are doub
 ## Compatibility
 
 - **Energy** changes apply to Story Mode difficulty. Crafting, upgrade and item changes are shared tables and apply on every difficulty.
-- Lazarus Hellfire Pistol, Lazarus Overcharge, Lazarus Bottomless Pyres, Lazarus Eternal Flame (or Lazarus Undying Arsenal) and Lazarus Scavenger's Fortune all work together: no two change the same game file.
+- Lazarus Hellfire Pistol, Lazarus Overcharge, Lazarus Bottomless Pyres, Lazarus Eternal Flame (or Lazarus Undying Arsenal), Lazarus Scavenger's Fortune, Lazarus Pyroclasm Gladius and the Lazarus Quickening mods (Phantom Step, Riftwalker, Hunter's Sigil) all work together: no two change the same game file.
 - **Conflicts with** other mods that change crafting, item, upgrade or Story Mode loot tables, including Azoriya's own files. Use one or the other.
 
 ## Installation

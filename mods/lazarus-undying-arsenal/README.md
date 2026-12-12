@@ -4,23 +4,23 @@
 ![image2](image2.jpg)
 
 ## Download
-- [LazarusUndyingArsenal_1.0_build27089355.zip](https://github.com/Grimish-ng/cronos-mods/releases/download/lazarus-undying-arsenal-v1.0/LazarusUndyingArsenal_1.0_build27089355.zip)
+- [LazarusUndyingArsenal_1.1_build27089355.zip](https://github.com/Grimish-ng/cronos-mods/releases/download/lazarus-undying-arsenal-v1.1/LazarusUndyingArsenal_1.1_build27089355.zip)
 
-Release page: [lazarus-undying-arsenal-v1.0](https://github.com/Grimish-ng/cronos-mods/releases/tag/lazarus-undying-arsenal-v1.0)
+Release page: [lazarus-undying-arsenal-v1.1](https://github.com/Grimish-ng/cronos-mods/releases/tag/lazarus-undying-arsenal-v1.1)
 
 
 ## Infinite Ammo Pack - Overcharge + Bottomless Pyres + Eternal Flame in one download
-**Version 1.0**: a new mod for the Lazarus Update.
+**Version 1.1**: now covers the Cronos: Lazarus DLC too (one package for both campaigns).
 
 Inspired by [Infinite Charge Shots](https://www.nexusmods.com/cronosthenewdawn/mods/68) by **argisht**, and [Infinite Pyre Ammo](https://www.nexusmods.com/cronosthenewdawn/mods/72) and [Infinite Torch Fuel](https://www.nexusmods.com/cronosthenewdawn/mods/71) by **MaVeRicK (IMaVeRicK)**. Uses the same value changes, built from scratch on the Lazarus game files.
 
-**Built for the Lazarus Update**: Steam build 27089355, the Dec 3, 2026 patch that launched the **Cronos: Lazarus** DLC. Tested in the base game on that build. It doesn't change the DLC's new weapons and hasn't been tested inside the Lazarus campaign yet. You don't need the DLC to use it.
+**Built for Steam build 27089355** (Dec 3, 2026). **Version 1.1 covers the base game AND the Cronos: Lazarus DLC in one package.** Without the DLC it works exactly like 1.0. Tested in game in the base campaign; the Lazarus part was checked against the game files.
 
 ## What's inside
 
-- **Lazarus Overcharge**: charged shots cost no extra ammo on the Annihilator, Heavy Rifle, Smart Gun and Spread Gun.
+- **Lazarus Overcharge**: charged shots cost no extra ammo on the Annihilator, Heavy Rifle, Smart Gun and Spread Gun (**1.1:** and the Lazarus Anvil).
 - **Lazarus Bottomless Pyres**: unlimited Pyre (mine trap) ammo.
-- **Lazarus Eternal Flame**: unlimited torch (flamethrower) fuel.
+- **Lazarus Eternal Flame**: unlimited torch (flamethrower) fuel (**1.1:** and the Lazarus flamethrower).
 
 Use this pack **or** the three separate mods, not both. Each folder is its own pak, so you can skip any you don't want.
 
@@ -29,7 +29,7 @@ Each pak contains only the file(s) it changes. No bundled copies of other game f
 
 ## Compatibility
 
-- Works with Lazarus Hellfire Pistol and Lazarus Scavenger's Fortune (no shared files).
+- Works with Lazarus Hellfire Pistol, Lazarus Scavenger's Fortune, Lazarus Pyroclasm Gladius and the Lazarus Quickening mods (Phantom Step, Riftwalker, Hunter's Sigil): no shared files.
 - **Tested on:** Steam, Linux (Proton), all three together. Windows uses the same files.
 
 ## Installation

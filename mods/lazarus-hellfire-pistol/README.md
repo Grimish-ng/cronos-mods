@@ -5,18 +5,18 @@
 ![image3 - version chart](image3---version-chart.png)
 
 ## Download
-- [LazarusHellfirePistol_101QC_Fire_QuickCharge_1.0_build27089355.zip](https://github.com/Grimish-ng/cronos-mods/releases/download/lazarus-hellfire-pistol-v1.0/LazarusHellfirePistol_101QC_Fire_QuickCharge_1.0_build27089355.zip)
-- [LazarusHellfirePistol_101_Fire_1.0_build27089355.zip](https://github.com/Grimish-ng/cronos-mods/releases/download/lazarus-hellfire-pistol-v1.0/LazarusHellfirePistol_101_Fire_1.0_build27089355.zip)
-- [LazarusHellfirePistol_102_Fire_FreeChargedShot_1.0_build27089355.zip](https://github.com/Grimish-ng/cronos-mods/releases/download/lazarus-hellfire-pistol-v1.0/LazarusHellfirePistol_102_Fire_FreeChargedShot_1.0_build27089355.zip)
-- [LazarusHellfirePistol_103_Fire_FreeChargedShot_QuickCharge_1.0_build27089355.zip](https://github.com/Grimish-ng/cronos-mods/releases/download/lazarus-hellfire-pistol-v1.0/LazarusHellfirePistol_103_Fire_FreeChargedShot_QuickCharge_1.0_build27089355.zip)
-- [LazarusHellfirePistol_104_Fire_FreeChargedShot_QuickCharge_3xRadius_99Pierce_1.0_build27089355.zip](https://github.com/Grimish-ng/cronos-mods/releases/download/lazarus-hellfire-pistol-v1.0/LazarusHellfirePistol_104_Fire_FreeChargedShot_QuickCharge_3xRadius_99Pierce_1.0_build27089355.zip)
-- [LazarusHellfirePistol_105_Fire_FreeChargedShot_QuickCharge_3xRadius_99Pierce_x100Damage_1.0_build27089355.zip](https://github.com/Grimish-ng/cronos-mods/releases/download/lazarus-hellfire-pistol-v1.0/LazarusHellfirePistol_105_Fire_FreeChargedShot_QuickCharge_3xRadius_99Pierce_x100Damage_1.0_build27089355.zip)
+- [LazarusHellfirePistol_101QC_F_QC_1.1_build27089355.zip](https://github.com/Grimish-ng/cronos-mods/releases/download/lazarus-hellfire-pistol-v1.1/LazarusHellfirePistol_101QC_F_QC_1.1_build27089355.zip)
+- [LazarusHellfirePistol_101_F_1.1_build27089355.zip](https://github.com/Grimish-ng/cronos-mods/releases/download/lazarus-hellfire-pistol-v1.1/LazarusHellfirePistol_101_F_1.1_build27089355.zip)
+- [LazarusHellfirePistol_102_F_FC_1.1_build27089355.zip](https://github.com/Grimish-ng/cronos-mods/releases/download/lazarus-hellfire-pistol-v1.1/LazarusHellfirePistol_102_F_FC_1.1_build27089355.zip)
+- [LazarusHellfirePistol_103_F_FC_QC_1.1_build27089355.zip](https://github.com/Grimish-ng/cronos-mods/releases/download/lazarus-hellfire-pistol-v1.1/LazarusHellfirePistol_103_F_FC_QC_1.1_build27089355.zip)
+- [LazarusHellfirePistol_104_F_FC_QC_WP_1.1_build27089355.zip](https://github.com/Grimish-ng/cronos-mods/releases/download/lazarus-hellfire-pistol-v1.1/LazarusHellfirePistol_104_F_FC_QC_WP_1.1_build27089355.zip)
+- [LazarusHellfirePistol_105_F_FC_QC_WP_XD_1.1_build27089355.zip](https://github.com/Grimish-ng/cronos-mods/releases/download/lazarus-hellfire-pistol-v1.1/LazarusHellfirePistol_105_F_FC_QC_WP_XD_1.1_build27089355.zip)
 
-Release page: [lazarus-hellfire-pistol-v1.0](https://github.com/Grimish-ng/cronos-mods/releases/tag/lazarus-hellfire-pistol-v1.0)
+Release page: [lazarus-hellfire-pistol-v1.1](https://github.com/Grimish-ng/cronos-mods/releases/tag/lazarus-hellfire-pistol-v1.1)
 
 
 ## Burning Starter Pistol - 6 versions, pick one
-**Version 1.0**: a new mod for the Lazarus Update.
+**Version 1.1**: short folder names with codes (F, FC, QC, WP, XD), like the other Lazarus mods. The mod itself is unchanged: same paks as 1.0.
 
 Inspired by [Burning Starter Pistol with versions](https://www.nexusmods.com/cronosthenewdawn/mods/54) by **MMCtoyo**. Versions 101-105 use MMCtoyo's same value changes and 101QC combines two of them, all built from scratch on the Lazarus game files.
 
@@ -26,14 +26,14 @@ Your Starter Pistol gets the torch's **burn effect**: it sets enemies and flesh 
 
 ## Which version?
 
-- **101 - Fire**: Fire on every shot. Normal and charged shots use ammo. Normal charge (1.35 s).<br>Folder: *LazarusHellfirePistol_101_Fire*
-- **101QC - Fire + Quick Charge**: Like 101, with a 0.5 s charge. Normal and charged shots still use ammo.<br>Folder: *LazarusHellfirePistol_101QC_Fire_QuickCharge*
-- **102 - Fire + Free Charged Shot**: Like 101, but charged shots don't use ammo. Normal charge.<br>Folder: *LazarusHellfirePistol_102_Fire_FreeChargedShot*
-- **103 - Fire + Free Charged Shot + Quick Charge**: Like 102, with a 0.5 s charge.<br>Folder: *LazarusHellfirePistol_103_Fire_FreeChargedShot_QuickCharge*
-- **104 - 103 + 3x Radius + 99 Pierce**: Like 103, plus 3x shot radius and piercing 10 -> 99.<br>Folder: *LazarusHellfirePistol_104_Fire_FreeChargedShot_QuickCharge_3xRadius_99Pierce*
-- **105 - 104 + x100 Charged Damage**: Like 104, plus charged-shot damage x100.<br>Folder: *LazarusHellfirePistol_105_Fire_FreeChargedShot_QuickCharge_3xRadius_99Pierce_x100Damage*
+- **101 [F] - Fire**: Fire on every shot. Normal and charged shots use ammo. Normal charge (1.35 s).<br>Folder: *LazarusHellfirePistol_101_F*
+- **101QC [F_QC] - Fire + Quick Charge**: Like 101, with a 0.5 s charge. Normal and charged shots still use ammo.<br>Folder: *LazarusHellfirePistol_101QC_F_QC*
+- **102 [F_FC] - Fire + Free Charged Shot**: Like 101, but charged shots don't use ammo. Normal charge.<br>Folder: *LazarusHellfirePistol_102_F_FC*
+- **103 [F_FC_QC] - Fire + Free Charged Shot + Quick Charge**: Like 102, with a 0.5 s charge.<br>Folder: *LazarusHellfirePistol_103_F_FC_QC*
+- **104 [F_FC_QC_WP] - 103 + 3x Radius + 99 Pierce**: Like 103, plus 3x shot radius and piercing 10 -> 99.<br>Folder: *LazarusHellfirePistol_104_F_FC_QC_WP*
+- **105 [F_FC_QC_WP_XD] - 104 + x100 Charged Damage**: Like 104, plus charged-shot damage x100.<br>Folder: *LazarusHellfirePistol_105_F_FC_QC_WP_XD*
 
-**Folder names say what each version does:** Fire = burn on every shot, QuickCharge = 0.5 s charge (normal is 1.35 s), FreeChargedShot = charged shots don't use ammo, 3xRadius_99Pierce = bigger hits that pierce, x100Damage = charged shot damage x100.
+**Codes in the folder name:** **F** Fire on every shot, **FC** Free Charged shot (no ammo), **QC** Quick Charge (0.5 s, normal 1.35 s), **WP** Wide (3x shot radius) + 99 Pierce, **XD** x100 charged-shot Damage.
 
 ## Good to know
 
@@ -45,13 +45,13 @@ Your Starter Pistol gets the torch's **burn effect**: it sets enemies and flesh 
 ## Compatibility
 
 - **Changes only** the Starter Pistol (GravityGunContainer_BP). Conflicts with other Starter Pistol mods.
-- Lazarus Hellfire Pistol, Lazarus Overcharge, Lazarus Bottomless Pyres, Lazarus Eternal Flame (or Lazarus Undying Arsenal) and Lazarus Scavenger's Fortune all work together: no two change the same game file.
+- Lazarus Hellfire Pistol, Lazarus Overcharge, Lazarus Bottomless Pyres, Lazarus Eternal Flame (or Lazarus Undying Arsenal), Lazarus Scavenger's Fortune, Lazarus Pyroclasm Gladius and the Lazarus Quickening mods (Phantom Step, Riftwalker, Hunter's Sigil) all work together: no two change the same game file.
 - **Tested on:** Steam, Linux (Proton). Windows uses the same files. Version 105 (which contains every change) was tested in game; the others were checked byte for byte.
 
 ## Installation
 **Install only ONE version.** They all change the same game file.
 
-**Step 0 - Remove old versions.** Delete any other Starter Pistol mod, including MMCtoyo's original Burning1stGun_*_P files (check both Paks and Paks\~mods). Older versions of these mods were named BurningStarterPistol_*, InfiniteChargeShots_Rebuilt, InfinitePyreAmmo_Rebuilt, InfiniteTorchFuel_Rebuilt and RebalanceYourAmmoAndEnergy. Delete those folders from Paks\~mods before installing: they change the same files.
+**Step 0 - Remove old versions.** Version 1.0 used long folder names (LazarusHellfirePistol_101_Fire, ..._105_Fire_FreeChargedShot_...): delete that folder, the new one replaces it. Delete any other Starter Pistol mod, including MMCtoyo's original Burning1stGun_*_P files (check both Paks and Paks\~mods). Older versions of these mods were named BurningStarterPistol_*, InfiniteChargeShots_Rebuilt, InfinitePyreAmmo_Rebuilt, InfiniteTorchFuel_Rebuilt and RebalanceYourAmmoAndEnergy. Delete those folders from Paks\~mods before installing: they change the same files.
 
 **Step 1 - Open the game's Paks folder.**
 In Steam, right-click **Cronos: The New Dawn** > **Manage** > **Browse local files**, then open **Cronos > Content > Paks**.
@@ -65,13 +65,13 @@ In Steam, right-click **Cronos: The New Dawn** > **Manage** > **Browse local fil
 
 **Step 3 - Copy the mod's folder into ~mods**, keeping its .pak, .ucas and .utoc together:
 
-- Paks\~mods\**LazarusHellfirePistol_101QC_Fire_QuickCharge**\
+- Paks\~mods\**LazarusHellfirePistol_101QC_F_QC**\
 
 **Linux terminal shortcut** (run where you unzipped):
 
 ```
 P="$HOME/.local/share/Steam/steamapps/common/Cronos. The New Dawn/Cronos/Content/Paks"
-mkdir -p "$P/~mods" && cp -r LazarusHellfirePistol_101QC_Fire_QuickCharge "$P/~mods/"
+mkdir -p "$P/~mods" && cp -r LazarusHellfirePistol_101QC_F_QC "$P/~mods/"
 ```
 
 **Step 4 - Start the game normally.** No launch options, loaders or DLLs needed.
